@@ -62,10 +62,6 @@ export const REGIONS: StoreRegion[] = [
         city: "ביתר",
         stores: [{ name: "המעבדה של ביתר", address: "בניין דוד 21 (מפלס עליון)" }],
       },
-      {
-        city: "מודיעין עילית",
-        stores: [{ name: "סים טק", address: "נתיבות המשפט 19" }],
-      },
     ],
   },
   {
@@ -133,7 +129,6 @@ export const REGIONS: StoreRegion[] = [
       {
         city: "אשדוד",
         stores: [
-          { name: "מרכז הסלולר", address: "יהודה הנשיא 8" },
           { name: "Ok Tech", note: "בתיאום מראש", phones: ["08-850-5000"] },
         ],
       },
